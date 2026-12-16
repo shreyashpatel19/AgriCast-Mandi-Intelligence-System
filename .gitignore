@@ -1,0 +1,35 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Data files
+data/*.csv
+data/*.parquet
+data/*.joblib
+
+# Model artifacts
+models/*.joblib
+
+# Generated reports
+reports/*
+!reports/forecast_evaluation.csv
+!reports/forecast_chart_data.csv
+!reports/5_model_comparison.png
+!reports/6_forecast_test.png
+
+# System files
+.DS_Store
+Thumbs.db

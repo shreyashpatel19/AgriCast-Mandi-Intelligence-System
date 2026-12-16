@@ -1,0 +1,5 @@
+Crop,Horizon,Backtest,Model,MAE,Baseline_MAE
+Wheat,4,A (Jan 2024-Oct 2025),Ridge regression,82.88171202903875,76.72185970636215
+Wheat,4,A (Jan 2024-Oct 2025),Gradient boosting,85.57706615092705,76.72185970636215
+Wheat,4,B (Dec 2025-onward),Ridge regression,78.81620893829201,100.995
+Wheat,4,B (Dec 2025-onward),Gradient boosting,75.95243927869338,100.995
