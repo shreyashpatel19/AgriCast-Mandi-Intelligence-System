@@ -207,8 +207,9 @@ AgriCast/
 ### 1. Clone the Repository
 
 ```bash
-git clone < https://github.com/shreyashpatel19/AgriCast-.git >
-cd AgriCast
+git clone < https://github.com/shreyashpatel19/AgriCast-Mandi-Intelligence-System.git >
+
+cd AgriCast-Mandi-Intelligence-System
 ```
 
 ### 2. Create a Virtual Environment
@@ -280,12 +281,27 @@ AgriCast provides interactive analytical views for:
 4. Forecast evaluation and price predictions.
 5. Project methodology and limitations.
 
-**Dashboard screenshots will be added after final application verification.**
+## 📸 Application Screenshots
 
-<!-- Add genuine dashboard screenshots here before publishing.
+### Main Dashboard
 
 ![AgriCast Dashboard](assets/screenshots/dashboard.png)
--->
+
+### Mandi Market Comparison
+
+![Mandi Comparison](assets/screenshots/mandi_comparison.png)
+
+### Seasonal Analysis
+
+![Seasonal Analysis](assets/screenshots/seasonal_analysis.png)
+
+### Historical Price Trends
+
+![Price Trends](assets/screenshots/price_trends.png)
+
+### Forecasting & Evaluation
+
+![Forecast Lab](assets/screenshots/forecast_lab.png)
 
 ---
 
