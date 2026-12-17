@@ -289,7 +289,7 @@ AgriCast provides interactive analytical views for:
 
 ### Mandi Market Comparison
 
-![Mandi Comparison](assets/screenshots/mandi_comparison.png)
+![Mandi Comparison](assets/screenshots/market_comparison.png)
 
 ### Seasonal Analysis
 
